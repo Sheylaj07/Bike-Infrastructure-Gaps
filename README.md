@@ -36,7 +36,7 @@ Description: One row per place of interest locations with details including SEGM
 File: 'NYC_POI_2026.csv'
 
 Example:
-
+![input](POI input data.png)
 
 **Output:**
 
