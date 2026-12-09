@@ -60,9 +60,22 @@ Map version:
 
 # Plan 
 **Next Steps**
+
 -Filter out unusable areas for a bike route such as waterways and creeks.
+
 -Convert POI data points into longitude and latitude coordinates 
+
 -Use BallTree code to calculate distance from POI to nearest bike route
+
 -Add a conditon filtering out POIs calculated to be more than 250 meters from bike route.
--Map the bikr route data and calculated points of potential gaps  
+
+-Map the bikr route data and calculated points of potential gaps 
+
 **How i will check work**
+
+-Check that all results really pass the distance rule 
+
+-Check for duplicate POIs 
+
+-Check for non-bikable locations such as waterways
+
